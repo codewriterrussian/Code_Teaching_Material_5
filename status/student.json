@@ -78,7 +78,19 @@
     "homework": "完成 Q8,9,10，並提交 c297 至 ZeroJudge，回傳提交結果。",
     "homework_status": "pending",
     "next_class": "檢查 Q8、Q9、Q10 的完成情況及 c297 的提交結果，針對錯誤進行分析與講解，並加強模擬演算法及迴圈控制的綜合應用。"
+},{
+  "date": "2026-12-01",
+  "platform": "ZeroJudge",
+  "planned_questions": ["a009", "c462"],
+  "completed_questions": ["a009"],
+  "pending_questions": ["c462"],
+  "student_issue": "基礎程式設計能力良好，能快速獨立完成簡單題目，但遇到較複雜的字串處理問題時，仍需加強字串索引、迴圈控制、條件判斷及問題拆解能力。",
+  "teaching_note": "先透過 a009（解碼器）測試學生的基礎程式設計能力，學生能迅速獨立完成。接著嘗試 c462（交錯字串），學生認為題目具有一定難度，後續需加強字串處理、連續區段判斷及演算法邏輯。",
+  "homework": "完成 c462（交錯字串），提交至 ZeroJudge 並取得 AC（Accepted），回傳提交結果。",
+  "homework_status": "pending",
+  "next_class": "檢查 c462 的作業完成情況及 ZeroJudge 提交結果，針對錯誤進行分析與講解，並加強字串處理、迴圈控制、條件判斷及進階問題拆解能力。"
 }
+
 
   ]
 }
