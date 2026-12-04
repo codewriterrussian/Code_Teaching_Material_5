@@ -89,6 +89,18 @@
   "homework": "完成 c462（交錯字串），提交至 ZeroJudge 並取得 AC（Accepted），回傳提交結果。",
   "homework_status": "pending",
   "next_class": "檢查 c462 的作業完成情況及 ZeroJudge 提交結果，針對錯誤進行分析與講解，並加強字串處理、迴圈控制、條件判斷及進階問題拆解能力。"
+},
+{
+  "date": "2026-12-04",
+  "platform": "Notebook / ZeroJudge",
+  "planned_questions": ["h027", "Notebook 拆解練習題共 9 題"],
+  "completed_questions": ["Notebook 拆解練習題 8 題（共 9 題）"],
+  "pending_questions": ["Notebook 剩餘 1 題", "h027"],
+  "student_issue": "學生整體理解能力及程式設計能力良好，能完成大部分拆解後的練習題，但仍需加強將各個子問題的解法整合至完整題目的能力。",
+  "teaching_note": "本次課程以 ZeroJudge h027 為主要練習目標，將原題拆解為 9 個循序漸進的小問題，並透過 Notebook 進行練習，引導學生逐步理解題目所需的程式設計概念與演算法邏輯。學生已完成其中 8 題，整體學習進度良好，課堂練習完成率約為 89%。",
+  "homework": "獨立完成 ZeroJudge h027，提交至 ZeroJudge 並取得 AC（Accepted）。",
+  "homework_status": "pending",
+  "next_class": "檢查 h027 的作業完成情況及 ZeroJudge 提交結果，確認學生是否能將各個子問題的解法整合至完整程式，並針對尚未掌握的部分進行補充講解，持續加強問題拆解、演算法整合及獨立解題能力。"
 }
 
 
