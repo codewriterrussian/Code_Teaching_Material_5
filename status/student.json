@@ -141,6 +141,26 @@
   "homework": "獨立完成 ZeroJudge c165（掃雷遊戲），配分 100 分，並提交至 ZeroJudge 取得 AC（Accepted）。",
   "homework_status": "pending",
   "next_class": "檢查 c165 掃雷遊戲的作業完成情況與 ZeroJudge 提交結果，針對相鄰格子搜尋、方向判斷及陣列邊界處理進行補充講解，接續完成 e287 機器人的路徑，著重於二維陣列走訪、最小值搜尋、已走訪位置紀錄及路徑模擬。"
+},
+{
+  "date": "2026-12-15",
+  "platform": "Notebook / ZeroJudge",
+  "planned_questions": [
+    "IPYNB 練習題第 1～10 題",
+    "e287. 機器人的路徑"
+  ],
+  "completed_questions": [
+    "IPYNB 練習題第 1～6 題"
+  ],
+  "pending_questions": [
+    "IPYNB 練習題第 7～10 題（回家作業）",
+    "e287. 機器人的路徑（回家作業）"
+  ],
+  "student_issue": "學生已完成 IPYNB 教材前六題，對於二維陣列及迴圈操作已有一定程度的掌握，但仍需加強相鄰格子搜尋、陣列邊界判斷、最小值與座標紀錄、已走訪位置紀錄，以及路徑模擬的程式設計能力。",
+  "teaching_note": "本次課程使用 IPYNB 教材進行程式設計與解題練習，學生於課堂中完成第 1～6 題，剩餘第 7～10 題安排為回家作業。此外，針對 ZeroJudge e287 機器人的路徑進行程式邏輯分析與錯誤修正講解，著重於二維陣列的四方向搜尋、最小值選擇、座標更新及走訪狀態紀錄。學生需於課後完成程式修正，並將解答提交至 ZeroJudge。",
+  "homework": "獨立完成 IPYNB 教材第 7～10 題，並完成 ZeroJudge e287（機器人的路徑），將程式提交至 ZeroJudge 取得 AC（Accepted）。",
+  "homework_status": "pending",
+  "next_class": "本週五（2026-12-18）檢查 IPYNB 第 7～10 題的作業完成情況，以及 ZeroJudge e287 機器人的路徑的提交紀錄與判題結果，針對學生尚未掌握的程式設計觀念進行補充講解，再接續後續進階題型的練習。"
 }
 
 
