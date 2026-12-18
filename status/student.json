@@ -161,6 +161,26 @@
   "homework": "獨立完成 IPYNB 教材第 7～10 題，並完成 ZeroJudge e287（機器人的路徑），將程式提交至 ZeroJudge 取得 AC（Accepted）。",
   "homework_status": "pending",
   "next_class": "本週五（2026-12-18）檢查 IPYNB 第 7～10 題的作業完成情況，以及 ZeroJudge e287 機器人的路徑的提交紀錄與判題結果，針對學生尚未掌握的程式設計觀念進行補充講解，再接續後續進階題型的練習。"
+},
+{
+  "date": "2026-12-18",
+  "platform": "Notebook / ZeroJudge",
+  "planned_questions": [
+    "檢查上次課程作業",
+    "f606. 流量"
+  ],
+  "completed_questions": [
+    "e287. 機器人的路徑（AC）"
+  ],
+  "pending_questions": [
+    "IPYNB 練習題第 7～10 題（回家作業）",
+    "f606. 流量（回家作業）"
+  ],
+  "student_issue": "學生願意主動嘗試理解題目及思考解題方式，學習態度良好。但由於本次題目敘述較為複雜，學生在閱讀題目、理解題意及建立解題邏輯時較為吃力。建議加強二維串列的使用方式、索引規則及資料映射關係，並練習將題目條件轉換成程式邏輯。",
+  "teaching_note": "本次課程先確認上次 ZeroJudge e287（機器人的路徑）的作業已完成並取得 AC，接著進行 ZeroJudge f606（流量）的解題練習。由於題目敘述較為複雜，學生在理解題意及撰寫程式時較為卡頓，因此課堂中著重於題意分析、二維串列的操作及資料映射關係。學生雖然在理解題目時遇到困難，但仍願意嘗試思考及理解解題方式。",
+  "homework": "完成 IPYNB 教材第 7～10 題，複習二維串列的使用方式、索引規則及資料映射關係，並嘗試獨立完成 ZeroJudge f606（流量），將程式提交至 ZeroJudge 並取得 AC（Accepted）。",
+  "homework_status": "pending",
+  "next_class": "檢查 IPYNB 教材第 7～10 題的完成情況，以及 ZeroJudge f606（流量）的提交紀錄與判題結果。針對學生尚未掌握的二維串列操作、資料映射及題意理解進行補充講解，再接續後續進階題型的練習。"
 }
 
 
