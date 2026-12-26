@@ -181,6 +181,47 @@
   "homework": "完成 IPYNB 教材第 7～10 題，複習二維串列的使用方式、索引規則及資料映射關係，並嘗試獨立完成 ZeroJudge f606（流量），將程式提交至 ZeroJudge 並取得 AC（Accepted）。",
   "homework_status": "pending",
   "next_class": "檢查 IPYNB 教材第 7～10 題的完成情況，以及 ZeroJudge f606（流量）的提交紀錄與判題結果。針對學生尚未掌握的二維串列操作、資料映射及題意理解進行補充講解，再接續後續進階題型的練習。"
+},
+{
+  "date": "2026-12-22",
+  "platform": "Notebook / ZeroJudge / APCS 模擬題",
+  "planned_questions": [
+    "f606. 流量",
+    "APCS_202611m3. 轉動迷宮"
+  ],
+  "completed_questions": [
+    "f606 Notebook Q09、Q10（分別通過 74/74、106/106 組測試）",
+    "轉動迷宮 Notebook Q01～Q06（各題測試皆通過）"
+  ],
+  "pending_questions": [
+    "轉動迷宮 Notebook Q07～Q12（當日版本尚未完成）",
+    "f606 原題提交結果未確認"
+  ],
+  "student_issue": "當日課堂口述評語未留存；依 Notebook 紀錄，已能應用二維串列索引、邊界判斷、方向更新及連續移動，完整題目整合部分仍待確認。",
+  "teaching_note": "依 2026-12-22 Git 提交的學生版 Notebook 回補：接續 f606 流量的方案成本計算及最佳方案比較，Q09、Q10 測試通過；接著練習 APCS 轉動迷宮，完成起點搜尋、可走格判斷、旋轉方向、方向向量、下一格判斷及滾動位置等六題，測試皆通過。",
+  "homework": "當日實際交代的作業未留存，待教師確認。",
+  "homework_status": "unknown",
+  "next_class": "當日實際下次規劃未留存，待教師確認。"
+},
+{
+  "date": "2026-12-26",
+  "platform": "Notebook / APCS 模擬題",
+  "planned_questions": [
+    "APCS_202611m2. 連線計分",
+    "Notebook 分解練習"
+  ],
+  "completed_questions": [
+    "Notebook Q01、Q02、Q03、Q06、Q09（已保存測試結果皆通過）"
+  ],
+  "pending_questions": [
+    "Notebook Q10（回家作業）",
+    "APCS_202611m2. 連線計分（完整正確解法）"
+  ],
+  "student_issue": "學生整體程式設計程度良好，能主動思考多種解題方式，但遇到較複雜題目時容易同時考慮過多條件，使程式架構及撰寫邏輯較為混亂。建議先規劃解題框架，再逐步處理各項條件。",
+  "teaching_note": "本堂以 APCS 連線計分為主要練習，透過 Notebook 分解題目，協助學生修正二維串列座標、方向搜尋、邊界判斷及連線計分的實作方式，建立清楚的解題架構，減少不必要的繞路。",
+  "homework": "完成連線計分 Notebook 第10題，並獨立完成 APCS_202611m2 連線計分原題的正確程式寫法。",
+  "homework_status": "pending",
+  "next_class": "檢查 Notebook 第10題與連線計分原題的完整解法，確認程式架構、邊界條件、方向搜尋及計分邏輯。"
 }
 
 
